@@ -1,6 +1,6 @@
 ## General Availability
 
-The Azure-SDK-for-Go is still being released with a `beta` tag. As discussed in our [versioning](https://github.com/Azure/azure-sdk-for-go#versioning) documentation, we don't quite conform to [SemVer.org's recommendations](http://semver.org/spec/v2.0.0.html), and the `beta` tag is in use to denote that our SDK is not yet in General Availability. A quick acknowledgment, way too much of our code is being run in production for that kind of statement, and we're looking to get there as soon as possible with as few breaking changes as possible. In the sections immediately below, you can find the work that we feel is necessary to complete before releasing without the `beta` tag.
+The Azure-SDK-for-Go is still being released with a `beta` tag. As discussed in our [versioning](https://github.com/Azure/azure-sdk-for-go/wiki/Versioning) documentation, we don't quite conform to [SemVer.org's recommendations](http://semver.org/spec/v2.0.0.html), and the `beta` tag is in use to denote that our SDK is not yet in General Availability. A quick acknowledgment, way too much of our code is being run in production for that kind of statement, and we're looking to get there as soon as possible with as few breaking changes as possible. In the sections immediately below, you can find the work that we feel is necessary to complete before releasing without the `beta` tag.
 
 ### Supporting Multiple API Versions
 - *Expected to be included in an additive manner in v11.2.0-beta*
