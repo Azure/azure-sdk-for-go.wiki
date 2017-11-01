@@ -13,13 +13,16 @@ However, in doing so, we have linked the Azure-SDK-for-Go's version number and t
 To solve this problem, today in the [`dev` branch](https://github.com/Azure/azure-sdk-for-go/tree/2e898b2651b22b8d4654222a57d71da3de06729d/services), you can find a `services` directory containing code generated to support every API Version of every supported Azure service (this includes both Azure Resource Manager and Data-Plane services.) This solution allows for compile time safety, and allows for easy and safe switching between Azure API Versions by updating the import path that you target in your programs.
 
 ### Profiles
-- *Expected to be included in an addative manner in v11.2.0-beta*
+- *Expected to be included in an additive manner in v11.2.0-beta*
 
 In a world where multiple API Versions of a service are exposed, a developer must answer the question of which version to use. Things to consider while making that decision include: what is supported in the region you're developing against, which versions of services you have tested against, and which services inter-operate well with one another at given API Versions. Making these decisions could be a tricky, or at very least annoying, path to travel. That's why we've introduced the concept of "profiles" which add a layer of indirection between a developer and the actual API Version that will be used to fulfill a request. Basically, a profile is a bundle of services at different API Versions, that are known or believed to work together. You can see a examples of these profiles introduced in [commit `09b7f75`](https://github.com/Azure/azure-sdk-for-go/commit/09b7f75d0b75dab01d5152a968422915e4cb76ce). *(Note: You will need Go 1.9 or higher to use profiles.)*
 
 ### Long Running Operations
+- *Expected to be included in v12.0.0-beta*
 
-We admit it! The developers on this team all have a C# background, and we succumbed to temptation. When designing current LROs, we attempted to emulate the async/await pattern we were familiar with in the .NET world by using channels. Since releasing this, we have heard your feedback and come to understand that this was an anti-practice in Go. We're currently redesigning our support for this, and will try to keep the community involved before we release the new version.
+For operations which are likely to take a while, Azure's Resource Manager begins deployment and returns information to the invoking client on where to poll for status updates. Prior to v12, functions in our SDK which invoke such long-running operations return 2 channels, one which upon success receives a representation of the created resource, and one which receives errors. Continuous polling and population of these channels takes place in a goroutine.
+
+From v12, these functions return a future which can be manually checked for successful completion of the operation or errors. This leaves it up to the user to poll Azure or otherwise check on the original operation, with the help of the returned future.
 
 ### Adding context.Context
 
