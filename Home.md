@@ -1,6 +1,11 @@
-Welcome to the Azure-SDK-for-Go wiki! Our wiki provides information for builders and contributors, including our development [roadmap](https://github.com/Azure/azure-sdk-for-go/wiki/roadmap).
+Hello and welcome to the Azure SDK for Go wiki!
 
-You can find our user documentation in the following places:
- - [Microsoft Azure Docs](https://docs.microsoft.com/azure/)
+Some developer-related documentation for the SDK is maintained here, but for more official docs use the following:
+
+ - [Azure Updates feed](https://azure.microsoft.com/updates/)
+ - [docs.microsoft.com/go/azure](https://docs.microsoft.com/go/azure)
  - [GoDoc](https://godoc.org/github.com/Azure/azure-sdk-for-go)
- - [Azure-Samples on GitHub](https://github.com/Azure-Samples?&q=&type=&language=go)
+ - [Samples repo](https://github.com/Azure-Samples/azure-sdk-for-go-samples)
+
+Wiki docs
+ - [[SDK Update Practices]]
