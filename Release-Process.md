@@ -37,7 +37,8 @@
 1. Ensure your local master and latest branches are current.
 1. Run the “picker” tool (tools/picker) to merge non-breaking changes from latest into master.
    1. picker latest master
-   1. Resolve any merge conflicts
+   1. Resolve any merge conflicts ( ignore conflicts in the profiles)
+   1. Due to factors explained in https://github.com/Azure/azure-sdk-for-go/issues/2148, regenerate the profiles after the picker runs.
 1. Run the apidiff tool to generate a report between last release (e.g. v17.4.0) and HEAD (used to update CHANGELOG)
 1. Update CHANGELOG and version/version.go as required and commit
 1. Push to origin/master and create PR to upstream/master
