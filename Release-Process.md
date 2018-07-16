@@ -4,7 +4,7 @@
 
 1. Merge any auto-generated PRs that are complete
 1. In SDK repo ```git checkout latest```, pull upstream to ensure it’s up-to-date, then branch from it
-1. Update Gopkg.toml file with latest go-autorest then run ```dep ensure --update```
+1. Update Gopkg.toml file with latest go-autorest then run ```dep ensure -update```
 1. Update swagger_to_sdk_config.json with latest generator version (not strictly necessary but good to ensure we keep this in sync with the go-autorest version)
 1. Sync latest specs repo
 1. Run autorest on each config file
