@@ -46,5 +46,5 @@
 	All Microsoft open source projects follow a standard Code of Conduct. You can learn more about our CoC at
 	https://opensource.microsoft.com/codeofconduct/
 */
-package _SERVICENAME
+package _SERVICE_NAME_
 ``````
