@@ -8,5 +8,6 @@ Some developer-related documentation for the SDK is maintained here, but for mor
  - [Samples repo](https://github.com/Azure-Samples/azure-sdk-for-go-samples)
 
 Wiki docs
+ - [[doc.go template]]
  - [[SDK Update Practices]]
  - [[Roadmap]]
