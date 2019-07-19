@@ -22,7 +22,7 @@
 1. Do ```git merge latest```
    1. Probably safe to take theirs for any conflicts but always verify
 1. Run API diff tool to get the list of affected packages (should be all due to generator changes)
-   1. Run ```apidiff changelog D:\work\src\github.com\Azure\azure-sdk-for-go\services <commit from last release> <HEAD commit> > report.json```
+   1. Run ```apidiff changelog D:\work\src\github.com\Azure\azure-sdk-for-go\services <commit from last release> <HEAD commit>```
 1. Update CHANGELOG.md with updated package info
 1. Update version/version.go with correct version info
 1. Commit all the things then create a PR to master
