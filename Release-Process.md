@@ -13,6 +13,7 @@
    1. works but no parallelism so slow (~35 minutes)
    1. change this as required
 1. CD to profiles subdir in SDK repo and do ```go generate ./...``` to update all the profiles
+1. Run `gofmt -w ./services` to format all generated content
 1. ```git add``` all the things, submit PR to latest branch, when CI is green merge
 
 ### Merge Latest Branch Into Master
