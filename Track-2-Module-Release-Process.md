@@ -4,9 +4,14 @@
 1. Determine the version number of the module as per [semver 2.0](https://semver.org/) rules.
    1. For a new module, the version will be v1.0.0.  If it's a preview, the version will be v0.1.0.
    1. When updating an existing module, determine the latest module version by looking at the git tags for that module. `git tag -l sdk/<module>/v*`
-   1. For changes that *do not* impact public surface area (e.g. method bodies, comments), increment the patch version.
-   1. For changes that *add* public surface area (e.g. new APIs), increment the minor version and reset the patch version to zero.
-   1. For changes that *modify* public surface area (e.g. adding a new parameter to an API), increment the major version and reset the minor/patch versions to zero.
+   1. If updating a GA'ed module (i.e. v1.0.0+):
+      1. For changes that *do not* impact public surface area (e.g. method bodies, comments), increment the patch version.
+      1. For changes that *add* public surface area (e.g. new APIs), increment the minor version and reset the patch version to zero.
+      1. For changes that *modify* public surface area (e.g. adding a new parameter to an API), increment the major version and reset the minor/patch versions to zero.
+   1. If updating a preview module (i.e. v0.1.0+):
+      1. For all non-breaking changes, increment the patch version.
+      1. For all breaking changes, increment the minor version and reset the patch version to zero.
+      1. If the preview module is being promoted to GA, set the version to v1.0.0.
 1. Update the version number in client.go (don't use vscode as it mucks with formatting).  E.g. in `const telemetryInfo = "azsdk-go-armcompute/<version>"` replace `<version>` with the version number determined earlier.
 1. Execute the following tools:
    1. `go fmt .`
