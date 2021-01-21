@@ -1,4 +1,6 @@
 1. Releases should **ALWAYS** happen in master.  Any exceptions **MUST** be approved by the Go SDK team.
+1. Execute autorest using the track 2 code generator.
+   1. `autorest --use=@autorest/go@4.0.0-preview.11 <path to>/readme.md --go --tag=<tag> --output-folder=<track 2 output path> --module=github.com/Azure/azure-sdk-for-go/<module> --modelerfour.lenient-model-deduplication --license-header=MICROSOFT_MIT_NO_VERSION --file-prefix="zz_generated_"`
 1. Update `azcore` to the latest version. `go get -u github.com/Azure/azure-sdk-for-go/sdk/azcore@latest`
 1. Run the [apidiff tool](https://github.com/Azure/azure-sdk-for-go/tree/master/tools/apidiff) to detect any breaking changes.  Breaking changes **REQUIRE** the major version number to be bumped and the major version suffix to be added/updated in `go.mod`.
 1. Determine the version number of the module as per [semver 2.0](https://semver.org/) rules.
