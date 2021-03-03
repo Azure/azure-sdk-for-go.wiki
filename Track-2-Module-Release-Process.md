@@ -14,7 +14,7 @@
       1. For all non-breaking changes, increment the patch version.
       1. For all breaking changes, increment the minor version and reset the patch version to zero.
       1. If the preview module is being promoted to GA, set the version to v1.0.0.
-1. Update the version number in client.go (don't use vscode as it mucks with formatting).  E.g. in `const telemetryInfo = "azsdk-go-armcompute/<version>"` replace `<version>` with the version number determined earlier.
+1. Update the version number in `zz_generated_connection.go` (don't use vscode as it mucks with formatting).  E.g. in `const telemetryInfo = "azsdk-go-armcompute/<version>"` replace `<version>` with the version number determined earlier.
 1. Execute the following tools:
    1. `go fmt .`
    1. `go build`
