@@ -44,7 +44,7 @@ Use the [Azure CLI][azure_cli] snippet below to create/get client secret credent
 ## Enable applications for device code flow
 In order to authenticate a user through device code flow, you need to go to Azure Active Directory on Azure Portal and find you app registration and enable the following 2 configurations:
 
-![device code enable](https://github.com/Azure/azure-sdk-for-go/tree/master/sdk/azidentity/img/devicecode-enable.png)
+![device code enable](https://github.com/Azure/azure-sdk-for-go/blob/master/sdk/azidentity/img/devicecode-enable.png)
 
 This will let the application authenticate, but the application still doesn't have permission to log you into Active Directory, or access resources on your behalf. Open API Permissions, and enable Microsoft Graph, and the resources you want to access, e.g., Azure Service Management, Key Vault, etc:
 
