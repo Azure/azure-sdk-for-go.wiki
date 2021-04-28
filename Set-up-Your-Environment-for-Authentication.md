@@ -103,7 +103,7 @@ A system assigned managed identity is enabled by default in [Azure Cloud Shell](
 ### Virtual machines, App Services, Function Apps
 Go to [Azure Portal](https://portal.azure.com) and navigate to your resource. You should see an "Identity" tab:
 
-![azure portal managed identity](https://github.com/Azure/azure-sdk-for-go/tree/master/sdk/azidentity/img/azure-portal-managed-identity.png)
+![azure portal managed identity](https://github.com/Azure/azure-sdk-for-go/blob/master/sdk/azidentity/img/azure-portal-managed-identity.png)
 
 You will be able to configure either system assigned or user assigned identities. For user assigned identities, the client ID of the managed identity must be used to create the `ManagedIdentityCredential` or `DefaultAzureCredential`.
 
