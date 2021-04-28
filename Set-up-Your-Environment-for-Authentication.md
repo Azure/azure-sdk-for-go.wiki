@@ -48,7 +48,7 @@ In order to authenticate a user through device code flow, you need to go to Azur
 
 This will let the application authenticate, but the application still doesn't have permission to log you into Active Directory, or access resources on your behalf. Open API Permissions, and enable Microsoft Graph, and the resources you want to access, e.g., Azure Service Management, Key Vault, etc:
 
-![device code permissions](https://github.com/Azure/azure-sdk-for-go/tree/master/sdk/azidentity/img/devicecode-permissions.png)
+![device code permissions](https://github.com/Azure/azure-sdk-for-go/blob/master/sdk/azidentity/img/devicecode-permissions.png)
 
 Note that you also need to be the admin of your tenant to grant consent to your application when you login for the first time. Also note after 2018 your Active Directory may require your application to be multi-tenant. Select "Accounts in any organizational directory" under Authentication panel (where you enabled Device Code) to make your application a multi-tenant app.
 
@@ -57,7 +57,7 @@ You need to register an application in Azure Active Directory with permissions t
 
 You may notice in `InteractiveBrowserCredentialOptions`, a port number can be specified, and you need to add the redirect URL on this page too:
 
-![interactive redirect uri](https://github.com/Azure/azure-sdk-for-go/tree/master/sdk/azidentity/img/interactive-redirecturi.png)
+![interactive redirect uri](https://github.com/Azure/azure-sdk-for-go/blob/master/sdk/azidentity/img/interactive-redirecturi.png)
 
 In this case, the port number is 8765.
 
