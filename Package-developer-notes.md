@@ -2,7 +2,7 @@
 
 ## azopenai/azopenaiassistants
 
-These clients are both generated, using the TypeSpec, emitted into an Swagger file, which we then generate from using autorest.
+These clients are both generated. We compile the TypeSpec locally (see `build.go` for the exact commands), which is emitted into a Swagger file, which read using autorest.
 
 The TypeSpec source for these clients is here:
 * OpenAI (inference): https://github.com/Azure/azure-rest-api-specs/tree/main/specification/cognitiveservices/OpenAI.Inference
