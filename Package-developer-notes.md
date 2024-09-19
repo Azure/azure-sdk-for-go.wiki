@@ -8,7 +8,7 @@ The TypeSpec source for these clients is here:
 * OpenAI (inference): https://github.com/Azure/azure-rest-api-specs/tree/main/specification/cognitiveservices/OpenAI.Inference
 * OpenAI (assistants): https://github.com/Azure/azure-rest-api-specs/tree/main/specification/ai/OpenAI.Assistants
 
-### Regenerating
+**Regenerating**
 
 The basics, assuming everything is working correctly, are just:
 1. Update testdata/tsp-location.yaml to point to the proper Git commit for the TypeSpec. 
