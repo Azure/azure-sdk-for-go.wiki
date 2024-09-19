@@ -29,6 +29,6 @@ There are some caveats that you'll need to manually write code for:
 
   Note, this is different than a standard polymorphic type, where you'll see an 'extends' relationship. For these types the 'leaf types' (like `ChatMessageContentItem`) will generate, but the envelope/union type (`ChatMessageContent`) will not generate. There are two ways to handle this:
 
-  At this time, we don't have a standard way of handling this so the pattern that I have in OpenAI looks like this: 
+  At this time, we don't have a standard Azure SDK way of handling this pattern. In the azopenai packages we've gone with this:
   1. Create a [custom type](https://github.com/Azure/azure-sdk-for-go/blob/7664dd24aeda13ec5b7af4531047815c4682ca36/sdk/ai/azopenai/custom_client.go#L296)
   2. Create [construction functions](https://github.com/Azure/azure-sdk-for-go/blob/7664dd24aeda13ec5b7af4531047815c4682ca36/sdk/ai/azopenai/custom_client.go#L301) for each of the types in the union.
