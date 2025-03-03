@@ -38,7 +38,7 @@ After `service` and `module`, the `output-dir` would be `<sdk-repository-dir>/sd
 ## Step 3: Generate SDK
 
 ### Option 1: Use SDK Automation from REST API specifications
-After configuration is completed, making a draft pull request on azure-rest-api-specs repository would automatically trigger SDK generation for all configured SDKs. The automation will create new pull request on [azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) repository. One can fork it for further development.
+After configuration is completed, making a draft pull request on [azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs) repository would automatically trigger SDK generation for all configured SDKs. The automation will create new pull request on [azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) repository. One can fork it for further development.
 
 ### Option 2: Use `tsp-client` to generate sdk locally
 
