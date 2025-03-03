@@ -8,11 +8,11 @@ Make sure you are familiar with Git and [Go Packages](https://pkg.go.dev/).
 
 ## Step 1: Clarify your module folder in SDK repository
 
+> Namespace is decided by [SDK arch board](https://github.com/Azure/azure-sdk/).
+
 For `service`, it is usually your service name in [REST API specifications](https://github.com/Azure/azure-rest-api-specs). For instance, if the TypeSpec is under `specification/storage`, the service would normally be `storage`.
 
 For `package`, please refer to [Azure SDK Module Design](https://azure.github.io/azure-sdk/golang_introduction.html#azure-sdk-module-design) in Go Guideline. For example, if the service name is `storage`, the package should be `armstorage` or `azstorage`.(Use arm for management-plane packages, and az for all other packages.)
-
-> Namespace is decided by [SDK arch board](https://github.com/Azure/azure-sdk/).
 
 After `service` and `module`, the `output-dir` would be `<sdk-repository-dir>/sdk/<service>/<module>`. This is where the SDK code should be generated when you call `npx tsp compile`.
 
