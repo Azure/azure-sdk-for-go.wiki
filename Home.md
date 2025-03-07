@@ -10,3 +10,4 @@ Some developer-related documentation for the SDK is maintained here, but for mor
 Wiki docs
  - [[doc.go template]]
  - [[SDK Update Practices]]
+ - [[TypeSpec Go QuickStart]]
