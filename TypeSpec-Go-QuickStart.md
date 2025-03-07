@@ -19,9 +19,11 @@ After `service` and `module`, the `output-dir` would be `<sdk-repository-dir>/sd
 ## Step 2: TypeSpec configuration
 :ballot_box_with_check: It is recommended to configure TypeSpec package on [REST API specifications](https://github.com/Azure/azure-rest-api-specs). Please refer to [these guidelines](https://github.com/Azure/azure-rest-api-specs/blob/main/documentation/typespec-structure-guidelines.md).
 
-💡**Particularly, here is a sample for [tspconfig.yaml](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/hybridconnectivity/HybridConnectivity.Management/tspconfig.yaml).**
-
+💡**Particularly, here are templates for management plane and data plane service, you can use these templates:**
+- [ARM tspconfig template](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml)
+- [Data plane tspconfig template](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml)
 ### Go specific options for tspconfig.yaml
+
 :ballot_box_with_check: Please make sure `service-dir`, `package-dir`, `module` (for typespec-go) is correctly configured.
 - `service-dir`: Default as `sdk/<service>`. If your service is a management-plane service, like `specification/azurefleet/AzureFleet.Management`, the service dir needs to be `sdk/resourcemanager/computefleet`.
 - `package-dir`: Default as `<package>`.
@@ -29,11 +31,20 @@ After `service` and `module`, the `output-dir` would be `<sdk-repository-dir>/sd
 - `module-version`: Semantic version of the Go module(e.g. 1.2.3).
 - `fix-const-stuttering`: Default as `true`. Fix stuttering for `const` types and values.
 - `flavor`: Default as `azure` for azure service.
-- `generate-examples`: Default as `true`. Generates sample codes with the SDK..
+- `generate-samples`: Default as `true`. Generates sample codes with the SDK..
 - `generate-fakes`: Default as `true`. Generates test codes with the SDK..
 - `head-as-boolean`: Default as `true`. HEAD requests will return a boolean value based on the HTTP status code.
 - `inject-spans`: Default as `true`. Enables generation of spans for distributed tracing.
 - `factory-gather-all-params`: Default as `false`.  The `NewClientFactory` constructor gathers all parameters or only common parameters of clients.
+- `azcore-version`: Semantic version of azcore without the leading \'v\' to use if different from the default version (e.g. 1.2.3).
+- `disallow-unknown-fields`: Default as `false`. When true, unmarshalers will return an error when an unknown field is encountered in the payload.
+- `file-prefix`: Optional prefix to file names. For example, if you set your file prefix to "zzz_", all generated code files will begin with "zzz_".
+- `rawjson-as-bytes`: Default as `false`. When true, properties that are untyped (i.e. raw JSON) are exposed as []byte instead of any or map[string]any. The default is false.
+- `slice-elements-byval`: Default as `false`. When true, slice elements will not be pointer-to-type.
+- `single-client`: Indicates package has a single client. This will omit the Client prefix from options and response types. If multiple clients are detected, an error is returned. The default is false.
+- `stutter`: Uses the specified value to remove stuttering from types and funcs instead of the built-in algorithm.
+- `fix-const-stuttering`: Default as `false`. When true, fix stuttering for `const` types and values.
+
 
 ## Step 3: Generate SDK
 
