@@ -24,10 +24,10 @@ After `service` and `module`, the `output-dir` would be `<sdk-repository-dir>/sd
 - [Data plane tspconfig template](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml)
 ### Go specific options for tspconfig.yaml
 
-:ballot_box_with_check: Please make sure `service-dir`, `package-dir`, `module` (for typespec-go) is correctly configured.
+:ballot_box_with_check: Please make sure `service-dir`, `emitter-output-dir`, `module` (for typespec-go) is correctly configured.
 - `service-dir`: Default as `sdk/<service>`. If your service is a management-plane service, like `specification/azurefleet/AzureFleet.Management`, the service dir needs to be `sdk/resourcemanager/computefleet`.
-- `package-dir`: Default as `<package>`.
-- `module`: Default as "github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}".
+- `emitter-output-dir`: "{output-dir}/{service-dir}/<package>"
+- `module`: Default as "github.com/Azure/azure-sdk-for-go/{service-dir}/<package>".
 - `module-version`: Semantic version of the Go module(e.g. 1.2.3).
 - `fix-const-stuttering`: Default as `true`. Fix stuttering for `const` types and values.
 - `flavor`: Default as `azure` for azure service.
